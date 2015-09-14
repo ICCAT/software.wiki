@@ -1,8 +1,6 @@
 # Software Catalogue
 
-The original objectives of the ICCAT Software Catalogue was not to evaluate the relative merits of a particular stock assessment method, but to provide a check list of whether the software works as intended and is adequately documented.  Inclusion of a particular computer program in the ICCAT software catalogue did not guarantee that the software is free of bugs, nor dis it imply any sort of institutional endorsement for its use.   
-
-Inclusion in the catalogue was simply a way of documenting what steps, if any, the programmer had taken to ensure that the program does what it purports to do. 
+The original objective of the ICCAT Software Catalogue was not to evaluate the relative merits of a particular stock assessment method, but to provide a check list of whether the software works as intended and was adequately documented. Inclusion of a particular computer program in the ICCAT software catalogue did not guarantee that the software was free of bugs, nor did it imply any sort of endorsement for its use. Inclusion in the catalogue was simply a way of documenting what steps, if any, the programmer had taken to ensure that the program did what it purported to do. 
 
 Following the establishment of the catalogue various global initiative related to stock assessment have been implemented e.g. SISAM\footnote{\url{http://www.ices.dk/community/groups/Pages/SISAM.aspx}}. 
 
@@ -14,4 +12,4 @@ The first step in this process was to review current procedures by circulating a
 
 # Reinvigoration
 
-This document summarises the survey results and based on these proposes a new protocol for including software in the catalogue. As a \textit{straw person} the latest version of ASPIC\footnote{\url{http://www.mhprager.com/aspic.html}} has been reviewed using the new procedure.
+This document summarises the survey results and based on these proposes a new protocol for including software in the catalogue. As a \textit{straw person} the latest version of ASPIC\footnote{\url{http://www.mhprager.com/aspic.html}} has been reviewed using the new procedure. As an example of using a version control system for software development  
