@@ -1,1 +1,5 @@
-Welcome to the software wiki!
+# Software Catalogue
+
+The purpose of the catalogue is not to evaluate the relative merits of a method, but to provide a check list of whether the software works as intended and is adequately documented.  Inclusion of a particular computer program in the ICCAT software catalogue does not guarantee that the software is free of bugs, nor does it imply any sort of institutional endorsement for its use. Inclusion in the catalogue is simply a way of documenting what steps, if any, the programmer has taken to ensure that the program does what it purports to do. Following the establishment of the catalogue various global initiative related to stock assessment have been implemented. For example the Strategic Initiative on Stock Assessment Methods (SISAM\footnote{\url{http://www.ices.dk/community/groups/Pages/SISAM.aspx}}) aims to help advance knowledge on the use and development of stock assessments and guide scientists to the most appropriate stock assessment software/methods. The Working Group on Stock Assessment Methods (WGSAM) recommended working with SISAM to ensure that the ICCAT software catalogue becomes part of a worldwide repository of stock assessment methods. 
+
+#
