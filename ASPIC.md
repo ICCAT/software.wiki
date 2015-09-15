@@ -1,17 +1,21 @@
 # ASPIC (vers. 7.01)
 
-A suite of programs: ASPIC and the related programs ASPICP, and AGRAPH for projections and graphics
-
 Fits a generalized stock production model to catch and effort data without making an equilibrium approximation.
 
+The software is a suite of programs that includes ASPIC and the related programs ASPICP, and AGRAPH for projections and graphics.
 
-Current Catalog Entry:	September 2015
-First Cataloged by ICCAT:	July 2000 (vers. 3.82)
 
-Catalog Committee
-External:	
+***
 
-ICCAT Secretariat:	Laurence Kell (ICCAT Secrerariat, Spain)
+
+**Current Catalog Entry**	September 2015
+**First Cataloged by ICCAT**	July 2000 (vers. 3.82)
+
+**Catalogue Committee**
+Proposer:	
+Seconder:
+
+ICCAT Secretariat: Laurence Kell (ICCAT Secrerariat, Spain)
 
 
 
