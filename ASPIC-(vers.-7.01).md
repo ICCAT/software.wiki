@@ -1,9 +1,6 @@
-# ASPIC (vers. 7.01)
-
 Fits a generalized stock production model to catch and effort data without making an equilibrium approximation.
 
 The software is a suite of programs that includes ASPIC and the related programs ASPICP, and AGRAPH for projections and graphics.
-
 
 ***
 
@@ -17,14 +14,6 @@ Seconder:
 
 ICCAT Secretariat: Laurence Kell (ICCAT Secrerariat, Spain)
 
-
-
-
-
-
-
-NOTE: As part of its efforts to carry out Quality Management, ICCAT´s Standing Committee on Research and Statistics is developing a catalog of stock assessment applications. The purpose of the catalog is not to evaluate the relative merits of various assessment methods, but rather whether the software implementing the method works as intended and is adequately documented.
-
 1. CONTACT DETAILS
 
 Michael H. Prager
@@ -32,7 +21,7 @@ National Marine Fisheries Service
 NOAA Center for Coastal Fisheries and Habitat Research 101 Pivers Island Road
 Beaufort, NC  28516, USA mike.prager@mhprager.com
 
-2. LICENCE
+2.  LICENCE
 
 For legal reasons, only executable code and support files can be distributed freely, along with user’s manual and sample files.  However, source code is available from the author upon written request and with agreement to certain restrictions on redistribution. These restrictions are necessary because ASPIC includes a proprietary optimization routine from the book Numerical Recipes.
 
@@ -41,8 +30,6 @@ For legal reasons, only executable code and support files can be distributed fre
 The program can be downloaded from the author's Web site as a self-installing executable file.  Go to Web site
 
 http://www.mhprager.com/aspic.html
-
-
 
 4. INSTALLATION NEEDS AND OPERATING SYSTEM
 
