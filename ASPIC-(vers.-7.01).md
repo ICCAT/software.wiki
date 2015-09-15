@@ -124,27 +124,42 @@ The author is evaluating the practicality of expanding ASPIC to include features
 
 ## References
 
-Cadrin, S. X., S. H. Clark, et al.  1999.  Application of catch-survey models to the northern shrimp
+Cadrin, S. X., S. H. Clark, et al.  1999.  Application of catch-survey models to the northern shrimp fishery in the Gulf of Maine. North American Journal of Fisheries Management 19: 551-568.
 
-fishery in the Gulf of Maine. North American Journal of Fisheries Management 19: 551-568.
 Fletcher, R.I., 1978. On the restructuring of the Pella–Tomlinson system. Fish. Bull. 76: 515–521.
+
 Lotka, A. J.  1924.  Elements of physical biology. Reprinted 1956 as “Elements of mathematical biology” by Dover Press, N.Y., 465 p.
+
 Nelder, J. A., and R. Mead.  1965.  A simplex method for function minimization. Comp. J. 7:308–313.
+
 Pella, J. J.  1967.  A study of methods to estimate the Schaefer model parameters with special reference to the yellowfin tuna fishery in the eastern tropical Pacific ocean. Doctoral Dissertation, University of Washington, Seattle. 156 p.
+
 Pella, J. J. and P. K. Tomlinson.  1969.  A generalized stock production model. Bull. Inter-Am. Trop.
 Tuna Comm. 13:419–496.
+
 Polacheck, T. , R. Hilborn, and A. E. Punt. 1993. Fitting surplus production models: comparing methods and measuring uncertainty. Canadian Journal of Fisheries and Aquatic Science 50:2597–2607.
+
 Prager, M. H. 1994. A suite of extensions to a nonequilibrium surplus-production model. Fish. Bull.
 92374-389.
+
 Prager, M. H.  2002.  Comparison of logistic and generalized surplus-production models applied to swordfish, Xiphias gladius, in the north Atlantic Ocean.  Fish. Res. 58: 41–57.
+
 Prager, M. H., C. P. Goodyear, and G. P. Scott. 1996. Application of a surplus production model to a swordfish-like simulated stock with time-changing gear selectivity. Transactions of the American Fisheries Society 125~729--740.
+
 Prager, M. H., and C. P. Goodyear.  2001.  Effects of mixed-metric data on production model estimation: simulation study of a blue-marlin-like stock. Trans. Am. Fish. Soc. 130: 927–939.
+
 Prager, M. H., C. E. Porch, K. W. Shertzer, and J. F. Caddy.  2003.  Targets and limits for management of fisheries: A simple probability-based approach.  N. Am. J. Fish. Manage. 22: 349–361.
+
 Shertzer, K. W., and M. H. Prager.  2002.  Least median of squares: A suitable objective function for stock assessment models?  Can. J. Fish. Aquat. Sci. 59: 1474–1481.
+
 Quinn, T. J., and R. B. Deriso.  1999.  Quantitative fish dynamics.  Oxford University Press, NY.
+
 Schaefer, M. B.  1954.  Some aspects of the dynamics of populations important to the management of the commercial marine fisheries. Bull. Inter-Am. Trop. Tuna Comm. 1(2):27–56.
+
 Schaefer, M. B.  1957.  A study of the dynamics of the fishery for yellowfin tuna in the eastern tropical Pacific Ocean. Bull. Inter-Am. Trop. Tuna Comm. 2:247–268.
+
 Schnute, J.  1977.  Improved estimates from the Schaefer production model: theoretical considerations. J. Fish. Res. Board Can. 34:583–603.
+
 Williams, E. H., and M. H. Prager.  2002. Comparison of equilibrium and nonequilibrium estimators for the generalized production model. Can. J. Fish. Aquat. Sci. 59: 1533–1552.
 
 
