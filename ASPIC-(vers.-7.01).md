@@ -36,28 +36,28 @@ The sample files installed with the ASPIC Suite include several worked examples.
 # Details
 
 
-1. CONTACT DETAILS
+* CONTACT DETAILS
 
 Michael H. Prager
 National Marine Fisheries Service
 NOAA Center for Coastal Fisheries and Habitat Research 101 Pivers Island Road
 Beaufort, NC  28516, USA mike.prager@mhprager.com
 
-2.  LICENCE
+* LICENCE
 
 For legal reasons, only executable code and support files can be distributed freely, along with user’s manual and sample files.  However, source code is available from the author upon written request and with agreement to certain restrictions on redistribution. These restrictions are necessary because ASPIC includes a proprietary optimization routine from the book Numerical Recipes.
 
-3. WEBSITE
+* WEBSITE
 
 The program can be downloaded from http://www.mhprager.com/aspic.html
 
-4. INSTALLATION NEEDS AND OPERATING SYSTEM
+* INSTALLATION NEEDS AND OPERATING SYSTEM
 
 FORTRAN 95;
 
 Does not require other software to run, except operating system.  Presently available from author for 32-bit Windows (Windows 9x, Windows NT, Windows 2000, Windows XP).  Versions for Linux or other operating systems may be available on request.
 
-5. DESCRIPTION
+* DESCRIPTION
 
 ASPIC fits a several forms of surplus-production model to catch and relative abundance (or effort) data.  The program does not use the equilibrium approximation.  It uses an observation-error estimator.  Production model forms available include the logistic (Schaefer), exponential-yield (Fox), and generalized (Pella-Tomlinson in parameterization of Fletcher) models.  ASPIC uses bootstrapping to provide estimates of precision
 
@@ -73,18 +73,18 @@ Uncertainty in parameter is estimated using Bootstapping.
 
 Equations and a full descriptions is given in Prager (1994, 1995). The method is also described in Quinn and Deriso (1999), p. 77.  The parameterization of the Pella–Tomlinson (generalized) production model is that of Fletcher (1978)
 
-6. INTERFACE
+* INTERFACE
 
-* One to ten series of data on (1) relative abundance or fishing effort and (2) removals
-* Starting guesses and constraints on parameters (K, MSY, q, B1/K).
-* Some control parameters are required (e.g., convergence criteria), but the sample input files provide values that are sufficient, and most changes results in worse results.
-* Items for user convenience, such as run title and text description of each data series.
+** One to ten series of data on (1) relative abundance or fishing effort and (2) removals
+** Starting guesses and constraints on parameters (K, MSY, q, B1/K).
+** Some control parameters are required (e.g., convergence criteria), but the sample input files provide values that are sufficient, and most changes results in worse results.
+** Items for user convenience, such as run title and text description of each data series.
 
-7. PROGRAM OUTPUTS
+* PROGRAM OUTPUTS
 
 ASCII files with a variety of outputs, including a special file for loading into R.
 
-8. DIAGNOSTICS
+* DIAGNOSTICS
 
 * Goodness-of-fit information (ANOVA table and R-squared).
 * Plots of estimated vs. observed CPUE.
@@ -96,17 +96,17 @@ ASCII files with a variety of outputs, including a special file for loading into
 * Limits on number of iterations allowed for convergence.
 * Error codes and error messages on screen, on the output, and in the summary files whenever a recognized error condition is encountered.
 
-10. HISTORY OF METHOD PEER REVIEW
+* HISTORY OF METHOD PEER REVIEW
 
 The basic model underlying ASPIC was described by Lotka (1924).  It was introduced to fishery science in a quantitative way by Schaefer (1954, 1957). The fitting algorithm (forward projection) was applied to this problem by Pella (1967), who also derived the analytical solution conditioned on effort, and by Pella and Tomlinson (1969).  Both of the preceding authors described applications to yellowfin tuna.  A system of equations similar to that used in ASPIC was described by Schnute (1977). The polytope optimization method is described in Nelder and Mead (1965).  The specific combination of theory, fitting algorithm, and optimization technique, along with several characteristic extensions, are detailed in Prager (1994).  Some aspects of application to Atlantic swordfish are described in Prager  et al. (1995). Prager et al. (1996) examined performance under changing gear selectivity. Prager and Goodyear (2001) examined performance with inconsistently measured data. Prager (2002) compared logistic and generalized estimates from ASPIC; in the course of doing so, the correctness of the generalized estimates was examined.  Williams and Prager (2002) compared ASPIC to PRODFIT in fitting the generalized model.  Shertzer and Prager (2002) compared two objective functions (SSE and LAV) available in ASPIC to a third objective function (LMS) that was temporarily implemented (and found problematic). ASPIC has been used in numerous peer-reviewed assessments in the U.S. and by several international fish conservation and management bodies, including NAFO, ICES, and ICCAT.
 
-11. STEPS TAKEN BY PROGRAMMER FOR VALIDATION
+* STEPS TAKEN BY PROGRAMMER FOR VALIDATION
 
 Great care has been taken to write the program in standard-compliant Fortran 95 and to use the error- checking facilities of that language.  The program has been compiled under several compilers with all error-checking options enabled to detect any errors in array bounds, argument matching, undefined or nonstandard language (Fortran) features, and so on. Collaborators have reviewed many sections of the source code.
 
 The author has written a simulation program and used it to generate numerous simulated data sets. These have been analyzed by ASPIC to verify that correct answers are obtained. As well, the author has offered to correct any bug encountered or suspected by others, and has analyzed several such incidents. ASPIC was used in a simulation study of the generalized production model in which nearly 50,000 simulated data sets were fit (Williams and Prager 2002). Any unexpected behavior of the program was analyzed and corrected.
 
-12. TESTS CONDUCTED BY OTHERS
+* TESTS CONDUCTED BY OTHERS
 
 Several simulation studies have been published using ASPIC. One that comes to mind is Cadrin et al. (1999). Also, Polacheck (1993) compared statistical assumptions and preferred observation-error estimators such as ASPIC to process-error estimators.
 
