@@ -86,15 +86,15 @@ ASCII files with a variety of outputs, including a special file for loading into
 
 * DIAGNOSTICS
 
-* Goodness-of-fit information (ANOVA table and R-squared).
-* Plots of estimated vs. observed CPUE.
-* Time plots of residuals for each series.
-* Checks that parameters are not at constraints; warning messages if they are.
-* Plots of population trajectories.
-* Values of coverage index and nearness index (experimental).
-* When fitting generalized model, the Akaike Information Criterion value for both the logistic and generalized fits; also, an F-test comparing the two models.
-* Limits on number of iterations allowed for convergence.
-* Error codes and error messages on screen, on the output, and in the summary files whenever a recognized error condition is encountered.
+1. Goodness-of-fit information (ANOVA table and R-squared).
+2. Plots of estimated vs. observed CPUE.
+3. Time plots of residuals for each series.
+4. Checks that parameters are not at constraints; warning messages if they are.
+5. Plots of population trajectories.
+6. Values of coverage index and nearness index (experimental).
+7. When fitting generalized model, the Akaike Information Criterion value for both the logistic and generalized fits; also, an F-test comparing the two models.
+8. Limits on number of iterations allowed for convergence.
+9. Error codes and error messages on screen, on the output, and in the summary files whenever a recognized error condition is encountered.
 
 * HISTORY OF METHOD PEER REVIEW
 
