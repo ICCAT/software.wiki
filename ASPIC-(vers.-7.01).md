@@ -1,6 +1,6 @@
 Fits a generalized stock production model to catch and effort data without making an equilibrium approximation.
 
-The software is a suite of programs that includes ASPIC and the related programs ASPICP, and AGRAPH for projections and graphics.
+The software is a suite of programs that includes ASPIC ASPICP, and AGRAPH for projections and graphics and FTEST to compares statistically nested ASPIC runs
 
 ***
 
@@ -9,7 +9,9 @@ The software is a suite of programs that includes ASPIC and the related programs
 **First Cataloged by ICCAT**	July 2000 (vers. 3.82)
 
 **Catalogue Committee**
+
 Proposer:	
+
 Seconder:
 
 ICCAT Secretariat: Laurence Kell (ICCAT Secrerariat, Spain)
@@ -125,7 +127,8 @@ Two special ASCII output files.  First, a *.prn file with observed and estimated
 ASPIC is the main program in a related set of four programs, termed by the author the "ASPIC Suite." The four programs are
 
 ASPIC	Fits stock-production model to data
-ASPICP	Makes stochastic projections from ASPIC bootstrap runs FTEST	Compares two statistically nested ASPIC runs
+ASPICP	Makes stochastic projections from ASPIC bootstrap runs 
+FTEST	Compares two statistically nested ASPIC runs
 AGRAPH	GUI program to make simple, publication-quality graphs of ASPIC runs Special features of ASPIC include the following
 1. Can analyze up to 10 data series, including series with removals (fisheries) and series without removals (indices).
 2. Can set any parameter constant, rather than estimating it.
