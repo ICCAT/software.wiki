@@ -4,9 +4,9 @@ The software is a suite of programs that includes ASPIC ASPICP, and AGRAPH for p
 
 ***
 
-**Current Catalog Entry**	September 2015
+**Current Entry**	September 2015
 
-**First Cataloged by ICCAT**	July 2000 (vers. 3.82)
+**First Entry**	July 2000 (vers. 3.82)
 
 **Catalogue Committee**
 
@@ -18,20 +18,18 @@ Reviewers:
 
 ICCAT Secretariat: Laurence Kell (ICCAT Secrerariat, Spain)
 
-# USERS GUIDE
+### USERS GUIDE
 
 The user’s guide is included in the installation as Adobe Acrobat document ASPICMAN.PDF. A Quick Reference Guide is also included.
 
-# EXAMPLES & TUTORIALS
+### EXAMPLES & TUTORIALS
 
 The sample files installed with the ASPIC Suite include several worked examples.  Also, typing “aspic
 -help” on the command line will cause ASPIC to generate a sample input file that is heavily commented. That sample can be edited and used as a template for the user’s input files. ASPIC can be run on the sample input file with the command “aspic sample” and the output file examined.
 
-# SOURCE CODE
+### SOURCE CODE
 
-# UNIT TESTS
-
-
+### UNIT TESTS
 
 ***
 
