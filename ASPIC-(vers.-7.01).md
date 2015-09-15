@@ -4,8 +4,8 @@ The software is a suite of programs that includes ASPIC and the related programs
 
 ***
 
-
 **Current Catalog Entry**	September 2015
+
 **First Cataloged by ICCAT**	July 2000 (vers. 3.82)
 
 **Catalogue Committee**
