@@ -114,7 +114,7 @@ Several simulation studies have been published using ASPIC. One that comes to mi
 
 ## ICCAT
 
-## AUTHORS NOTES
+## AUTHOR
 
 This version of ASPIC contains several improvements; most notably, the inclusion of the generalized (and as a special case, the Fox) production model.  To improve ease of use, the programs are now distributed as a self-installing executable file for 32-bit Windows. The installer includes program files, support files, documentation, and sample input and output files.  It also installs shortcuts that allow command-line or drag-and-drop operation and makes necessary adjustments to the user’s system. An uninstall program is also provided, which reverses all the preceding actions.
 
