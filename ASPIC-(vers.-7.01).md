@@ -33,6 +33,9 @@ The sample files installed with the ASPIC Suite include several worked examples.
 
 ***
 
+# Details
+
+
 1. CONTACT DETAILS
 
 Michael H. Prager
