@@ -10,4 +10,4 @@ The first step in this process was to circulate a questionnaire to rapporteurs o
 
 # Reinvigoration
 
-Based on the results of the survey a new protocol for including software in the catalogue is proposed. As a test the latest version of ASPIC\footnote{\url{http://www.mhprager.com/aspic.html}} has been reviewed using the protocol. As an example of using a version control system for software development a git repository has been created for the VPA2Box software.   
+Based on the results of the survey a new protocol for including software in the catalogue is proposed. As a test the latest version of ASPIC\footnote{\url{http://www.mhprager.com/aspic.html}} has been reviewed using the protocol. As an example of using a version control system for software development a git repository has also been created for the VPA2Box software.   
