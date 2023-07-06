@@ -19,7 +19,7 @@ The current ICCAT stock assessment software catalogue contains: <br>
 
 The latest package "SPiCt" has been added in 2023.
 
-This page also contains some useful tools in R [4. Tools](https://github.com/ICCAT/software/wiki/4.0-Tools).
+This page also contains some useful tools in R [4. Tools](https://github.com/ICCAT/software/wiki/4.-Tools).
 
 See https://guides.github.com/activities/hello-world/ for a quick introduction to the use of github.
 
