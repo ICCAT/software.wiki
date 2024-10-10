@@ -17,14 +17,15 @@ The current ICCAT stock assessment software catalogue contains: <br>
 [2.8 JABBA](https://github.com/ICCAT/software/wiki/2.8-JABBA), 
 [2.9 SPiCT](https://github.com/ICCAT/software/wiki/2.9-SPiCT)
 
-This page also contains some useful tools in R [4. Tools](https://github.com/ICCAT/software/wiki/4.-Tools).
-[4.1 ASPIC](https://github.com/ICCAT/software/wiki/4.1-ASPIC), 
-[4.2 mpb](https://github.com/ICCAT/software/wiki/4.2-mpb), 
-[4.3 VPA2Box](https://github.com/ICCAT/software/wiki/4.3-VPA2Box), 
-[4.4 FLXSA](https://github.com/ICCAT/software/wiki/4.4-BycatchEstimationTool), 
-[4.5 Stock Synthesis](https://github.com/ICCAT/software/wiki/4.5-FLBEIA), 
-[4.6 ASAP](https://github.com/ICCAT/software/wiki/4.6-openMSE), 
+This page also contains some useful tools in R [4. Tools](https://github.com/ICCAT/software/wiki/4.-Tools): <br>
+[4.1 kobe](https://github.com/ICCAT/software/wiki/4.1-kobe) <br>
+[4.2 diags](https://github.com/ICCAT/software/wiki/4.2-diags) <br>
+[4.3 ss3diags](https://github.com/ICCAT/software/wiki/4.3-ss3diags) <br>
+[4.4 BycatchEstimator](https://github.com/ICCAT/software/wiki/4.4-BycatchEstimator) <br>
+[4.5 FLBEIA](https://github.com/ICCAT/software/wiki/4.5-FLBEIA) <br>
+[4.6 openMSE](https://github.com/ICCAT/software/wiki/4.6-openMSE) <br>
 
-The latest package "SPiCt" has been added in 2023.
+The two useful tools "FLBEIA" and "openMSE" have been added in 2024.
+
 See https://guides.github.com/activities/hello-world/ for a quick introduction to the use of github.
 
