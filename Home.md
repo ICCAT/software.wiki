@@ -25,7 +25,7 @@ This page also contains some useful tools in R [4. Tools](https://github.com/ICC
 [4.5 FLBEIA](https://github.com/ICCAT/software/wiki/4.5-FLBEIA) ,
 [4.6 openMSE](https://github.com/ICCAT/software/wiki/4.6-openMSE) <br>
 
-The two useful tools "FLBEIA" and "openMSE" have been added in 2024.
+The two tools "FLBEIA" and "openMSE" have been added in 2024.
 
 See https://guides.github.com/activities/hello-world/ for a quick introduction to the use of github.
 
