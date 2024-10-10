@@ -18,11 +18,11 @@ The current ICCAT stock assessment software catalogue contains: <br>
 [2.9 SPiCT](https://github.com/ICCAT/software/wiki/2.9-SPiCT)
 
 This page also contains some useful tools in R [4. Tools](https://github.com/ICCAT/software/wiki/4.-Tools): <br>
-[4.1 kobe](https://github.com/ICCAT/software/wiki/4.1-kobe) <br>
-[4.2 diags](https://github.com/ICCAT/software/wiki/4.2-diags) <br>
-[4.3 ss3diags](https://github.com/ICCAT/software/wiki/4.3-ss3diags) <br>
-[4.4 BycatchEstimator](https://github.com/ICCAT/software/wiki/4.4-BycatchEstimator) <br>
-[4.5 FLBEIA](https://github.com/ICCAT/software/wiki/4.5-FLBEIA) <br>
+[4.1 kobe](https://github.com/ICCAT/software/wiki/4.1-kobe), 
+[4.2 diags](https://github.com/ICCAT/software/wiki/4.2-diags), 
+[4.3 ss3diags](https://github.com/ICCAT/software/wiki/4.3-ss3diags), 
+[4.4 BycatchEstimator](https://github.com/ICCAT/software/wiki/4.4-BycatchEstimator), 
+[4.5 FLBEIA](https://github.com/ICCAT/software/wiki/4.5-FLBEIA) ,
 [4.6 openMSE](https://github.com/ICCAT/software/wiki/4.6-openMSE) <br>
 
 The two useful tools "FLBEIA" and "openMSE" have been added in 2024.
