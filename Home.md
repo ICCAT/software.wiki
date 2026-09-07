@@ -7,7 +7,7 @@ The catalogue has now been moved to this githib repository see https://github.co
 The various software packages have also been placed on a github repository, if the source code is available, see VPA2Box for example https://github.com/ICCAT/software/tree/master/packages/vpa2box
 
 The current ICCAT stock assessment software catalogue contains: <br>
-[2.1 ASPIC](https://github.com/ICCAT/software/wiki/2.1-ASPIC), 
+[2.1 ASPIC](https://github.com/ICCAT/software/wiki/2.01-ASPIC), 
 [2.2 mpb](https://github.com/ICCAT/software/wiki/2.2-mpb), 
 [2.3 VPA2Box](https://github.com/ICCAT/software/wiki/2.3-VPA2Box), 
 [2.4 FLXSA](https://github.com/ICCAT/software/wiki/2.4-FLXSA), 
