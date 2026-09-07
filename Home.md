@@ -8,24 +8,24 @@ The various software packages have also been placed on a github repository, if t
 
 The current ICCAT stock assessment software catalogue contains: <br>
 [2.1 ASPIC](https://github.com/ICCAT/software/wiki/2.01-ASPIC), 
-[2.2 mpb](https://github.com/ICCAT/software/wiki/2.2-mpb), 
-[2.3 VPA2Box](https://github.com/ICCAT/software/wiki/2.3-VPA2Box), 
-[2.4 FLXSA](https://github.com/ICCAT/software/wiki/2.4-FLXSA), 
-[2.5 Stock Synthesis](https://github.com/ICCAT/software/wiki/2.5-Stock-Synthesis), 
-[2.6 ASAP](https://github.com/ICCAT/software/wiki/2.6-ASAP), 
-[2.7 SAM](https://github.com/ICCAT/software/wiki/2.7-SAM), 
-[2.8 JABBA](https://github.com/ICCAT/software/wiki/2.8-JABBA), 
-[2.9 SPiCT](https://github.com/ICCAT/software/wiki/2.9-SPiCT)
+[2.2 mpb](https://github.com/ICCAT/software/wiki/2.02-mpb), 
+[2.3 VPA2Box](https://github.com/ICCAT/software/wiki/2.03-VPA2Box), 
+[2.4 FLXSA](https://github.com/ICCAT/software/wiki/2.04-FLXSA), 
+[2.5 Stock Synthesis](https://github.com/ICCAT/software/wiki/2.05-Stock-Synthesis), 
+[2.6 ASAP](https://github.com/ICCAT/software/wiki/2.06-ASAP), 
+[2.7 SAM](https://github.com/ICCAT/software/wiki/2.07-SAM), 
+[2.8 JABBA](https://github.com/ICCAT/software/wiki/2.08-JABBA), 
+[2.9 SPiCT](https://github.com/ICCAT/software/wiki/2.09-SPiCT)
+[2.10 SPiCT](https://github.com/ICCAT/software/wiki/2.10-a4a)
 
 This page also contains some useful tools in R [4. Tools](https://github.com/ICCAT/software/wiki/4.-Tools): <br>
-[4.1 kobe](https://github.com/ICCAT/software/wiki/4.1-kobe), 
-[4.2 diags](https://github.com/ICCAT/software/wiki/4.2-diags), 
-[4.3 ss3diags](https://github.com/ICCAT/software/wiki/4.3-ss3diags), 
+[4.1 kobe](https://github.com/ICCAT/software/wiki/4.01-kobe), 
+[4.2 diags](https://github.com/ICCAT/software/wiki/4.02-diags), 
+[4.3 ss3diags](https://github.com/ICCAT/software/wiki/4.03-ss3diags), 
 [4.4 BycatchEstimator](https://github.com/ICCAT/software/wiki/4.4-BycatchEstimator), 
-[4.5 FLBEIA](https://github.com/ICCAT/software/wiki/4.5-FLBEIA) ,
-[4.6 openMSE](https://github.com/ICCAT/software/wiki/4.6-openMSE) <br>
+[4.5 FLBEIA](https://github.com/ICCAT/software/wiki/4.05-FLBEIA) ,
+[4.6 openMSE](https://github.com/ICCAT/software/wiki/4.06-openMSE) <br>
 
-The two tools "FLBEIA" and "openMSE" have been added in 2024.
+"a4a" stock assessment software has been added in 2025.
 
-See https://guides.github.com/activities/hello-world/ for a quick introduction to the use of github.
 
