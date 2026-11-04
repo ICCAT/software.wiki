@@ -16,7 +16,7 @@ The current ICCAT stock assessment software catalogue contains: <br>
 [2.7 SAM](https://github.com/ICCAT/software/wiki/2.07-SAM), 
 [2.8 JABBA](https://github.com/ICCAT/software/wiki/2.08-JABBA), 
 [2.9 SPiCT](https://github.com/ICCAT/software/wiki/2.09-SPiCT)
-[2.10 SPiCT](https://github.com/ICCAT/software/wiki/2.10-a4a)
+[2.10 a4a](https://github.com/ICCAT/software/wiki/2.10-a4a)
 
 This page also contains some useful tools in R [4. Tools](https://github.com/ICCAT/software/wiki/4.-Tools): <br>
 [4.1 kobe](https://github.com/ICCAT/software/wiki/4.01-kobe), 
