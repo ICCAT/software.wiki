@@ -22,7 +22,7 @@ This page also contains some useful tools in R [4. Tools](https://github.com/ICC
 [4.1 kobe](https://github.com/ICCAT/software/wiki/4.01-kobe), 
 [4.2 diags](https://github.com/ICCAT/software/wiki/4.02-diags), 
 [4.3 ss3diags](https://github.com/ICCAT/software/wiki/4.03-ss3diags), 
-[4.4 BycatchEstimator](https://github.com/ICCAT/software/wiki/4.4-BycatchEstimator), 
+[4.4 BycatchEstimator](https://github.com/ICCAT/software/wiki/4.04-BycatchEstimator), 
 [4.5 FLBEIA](https://github.com/ICCAT/software/wiki/4.05-FLBEIA) ,
 [4.6 openMSE](https://github.com/ICCAT/software/wiki/4.06-openMSE) <br>
 
